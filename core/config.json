@@ -1,0 +1,11 @@
+{
+  "interval_seconds": 30,
+  "fail_threshold": 2,
+  "monitors": [
+    {"name": "Example site", "type": "http", "target": "https://example.com", "timeout_ms": 5000},
+    {"name": "Not found test", "type": "http", "target": "https://example.com/this-page-does-not-exist", "timeout_ms": 5000},
+    {"name": "DNS failure test", "type": "http", "target": "https://this-domain-does-not-exist.invalid", "timeout_ms": 5000},
+    {"name": "Example TLS", "type": "tls", "target": "example.com:443", "warn_days": 14, "timeout_ms": 5000},
+    {"name": "Expired cert test", "type": "tls", "target": "expired.badssl.com:443", "warn_days": 14, "timeout_ms": 5000}
+  ]
+}

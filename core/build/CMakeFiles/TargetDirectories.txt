@@ -1,0 +1,3 @@
+/home/at95/Desktop/uptimed/core/build/CMakeFiles/uptimed.dir
+/home/at95/Desktop/uptimed/core/build/CMakeFiles/edit_cache.dir
+/home/at95/Desktop/uptimed/core/build/CMakeFiles/rebuild_cache.dir

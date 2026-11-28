@@ -1,0 +1,5 @@
+{
+  "name": "uptimed",
+  "version": "0.1.0",
+  "dependencies": [ "curl", "nlohmann-json" ]
+}
